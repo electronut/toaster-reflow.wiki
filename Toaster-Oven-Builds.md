@@ -4,6 +4,7 @@ Some builds found on the web:
  
   https://www.youtube.com/watch?v=rZyP5G4Wfm0
 
+  Pickup Tool: https://www.youtube.com/watch?v=qJWUUK1s_G0
   Testing: https://www.youtube.com/watch?v=UgtwS7WhLeo
 
 2. Ben Heck show:
