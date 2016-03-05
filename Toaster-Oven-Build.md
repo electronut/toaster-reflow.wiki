@@ -9,6 +9,6 @@ https://www.youtube.com/watch?v=rZyP5G4Wfm0
   
   Testing: https://www.youtube.com/watch?v=UgtwS7WhLeo
 
-Purchase link for Rocketscream shield:
+*Purchase link for Rocketscream shield:*
 
-http://www.rocketscream.com/shop/reflow-oven-controller-shield-arduino-compatible
+http://www.rocketscream.com/blog/product/reflow-oven-controller-shield-arduino-compatible/
