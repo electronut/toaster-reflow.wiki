@@ -1,6 +1,6 @@
 Some builds found on the web:
 
-1.Using Rocketscream shield:
+1. Using Rocketscream shield:
  
   https://www.youtube.com/watch?v=rZyP5G4Wfm0
 
